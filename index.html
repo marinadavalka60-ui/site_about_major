@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Мажор — Сезон 1</title>
+  <meta name="description" content="Одностраничный сайт о сериале «Мажор» (1 сезон): сюжет, герои, галерея и интересные факты." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Skip link -->
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <!-- Header -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="На верх страницы">
+        <span class="brand__mark">M</span>
+        <span class="brand__text">Мажор · Сезон 1</span>
+      </a>
+
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav" aria-label="Навигация по странице">
+        <a href="#about">О сезоне</a>
+        <a href="#plot">Сюжет</a>
+        <a href="#characters">Герои</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#timeline">Таймлайн</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+
+      <div class="container hero__content">
+        <div class="hero__badge">Драма · Криминал · История взросления</div>
+
+        <h1 class="hero__title">«Мажор» — 1 сезон</h1>
+        <p class="hero__subtitle">
+          История Игоря Соколовского — избалованного наследника, который вынужден перейти из “золотой” жизни
+          к реальной ответственности и работе в полиции.
+        </p>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#plot">Читать сюжет</a>
+          <a class="btn btn--ghost" href="#characters">Герои</a>
+        </div>
+
+        <div class="hero__stats" role="list">
+          <div class="stat" role="listitem">
+            <div class="stat__num">1</div>
+            <div class="stat__label">сезон</div>
+          </div>
+          <div class="stat" role="listitem">
+            <div class="stat__num">10</div>
+            <div class="stat__label">эпизодов</div>
+          </div>
+          <div class="stat" role="listitem">
+            <div class="stat__num">1</div>
+            <div class="stat__label">главная трансформация героя</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">О сезоне</h2>
+          <p class="section__desc">
+            Первый сезон задаёт тон всей истории: от лёгкой самоуверенности к выбору, который меняет жизнь.
+          </p>
+        </div>
+
+        <div class="grid grid--2">
+          <div class="card card--soft">
+            <h3 class="card__title">Коротко</h3>
+            <p class="card__text">
+              Игорь Соколовский — типичный представитель «золотой молодёжи»: деньги, статус и вседозволенность
+              давно стали для него нормой. Он живёт на полной скорости, не задумываясь о последствиях своих
+              поступков и не воспринимая жизнь всерьёз.
+            </p>
+            
+            <p class="card__text">
+              После резонансного инцидента отец решает жёстко вмешаться и лишает Игоря привычного комфорта.
+              Вместо роскошной жизни он оказывается в отделе полиции в роли стажёра — там, где фамилия не
+              решает ничего.
+            </p>
+            
+            <p class="card__text">
+              Новая среда встречает его холодно: коллеги не доверяют, ошибки не прощаются, а ответственность
+              становится ежедневной реальностью. Игорю приходится учиться дисциплине, принимать правила и
+              отвечать за собственные решения.
+            </p>
+            
+            <p class="card__text">
+              Постепенно герой сталкивается не только с работой, но и с внутренними конфликтами: старые
+              привычки вступают в противоречие с новыми ценностями, а прошлое семьи начинает влиять на
+              настоящее. Первый сезон — это история трансформации человека, который вынужден взрослеть
+              под давлением обстоятельств.
+            </p>
+            
+            <ul class="list">
+              <li><strong>Тема:</strong> взросление и личная ответственность</li>
+              <li><strong>Тема:</strong> доверие, которое невозможно купить</li>
+              <li><strong>Тема:</strong> предательство и цена семейных решений</li>
+            </ul>
+        </div>
+
+          <div class="card card--image">
+            <img src="img/hero.jpg" alt="Заглушка: постер/кадр 1 сезона (замените на своё изображение)" loading="lazy" />
+            <div class="card__caption">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="trailer">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Трейлер 1 сезона</h2>
+          <p class="section__desc">
+            Официальный трейлер сериала «Мажор», первый сезон.
+          </p>
+        </div>
+    
+        <div class="video-wrapper">
+          <!-- VK Video -->
+          <iframe
+            src="https://vkvideo.ru/video_ext.php?oid=-95319155&id=171348638&hd=3" 
+            allow="autoplay; encrypted-media; fullscreen; picture-in-picture"
+            allowfullscreen
+            frameborder="0">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Plot -->
+    <section class="section section--alt" id="plot">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Сюжет</h2>
+          <p class="section__desc">
+            Ниже — авторское описание сюжета без копирования текстов из источников.
+          </p>
+        </div>
+
+        <div class="grid grid--2">
+          <article class="card">
+            <h3 class="card__title">Завязка</h3>
+            <p class="card__text">
+              Игорь Соколовский привык, что мир устроен “под него”. Но после ночной выходки,
+              которая заканчивается серьёзными последствиями, отец “обнуляет” его привилегии и отправляет
+              в полицию — туда, где статус не спасает, а ошибки стоят дорого.
+            </p>
+            <p class="card__text">
+              Новая среда быстро показывает Игорю: уважение здесь зарабатывается делом, а не фамилией.
+              Он вынужден учиться правилам, принимать ответственность и держать удар.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3 class="card__title">Развитие</h3>
+            <p class="card__text">
+              В отделе Игорь сталкивается с реальными преступлениями и сложными людьми: кто-то видит в нём “мажора”,
+              кто-то — угрозу, а кто-то — шанс на честную работу. Параллельно всплывают вопросы прошлого семьи,
+              которые превращают личные мотивы в часть профессиональных решений.
+            </p>
+            <p class="card__text">
+              Сезон держится на конфликте: Игорь пытается понять, где заканчивается удобная правда и начинается
+              ответственность — перед коллегами, близкими и самим собой.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3 class="card__title">Кульминация (без спойлеров)</h3>
+            <p class="card__text">
+              Ближе к финалу ставки растут: у Игоря появляется необходимость выбирать между привычными “короткими
+              путями” и более сложным, но честным решением. Итог сезона — не идеальная победа, а ясный поворот:
+              герой меняется и начинает платить цену за собственный выбор.
+            </p>
+            <div class="pill-row">
+              <span class="pill">Трансформация</span>
+              <span class="pill">Конфликт ценностей</span>
+              <span class="pill">Личная ставка</span>
+            </div>
+          </article>
+
+          <aside class="card card--soft">
+            <h3 class="card__title">Почему это работает</h3>
+            <ul class="list">
+              <li>Герой меняется на протяжении сезона, и это видно в поступках.</li>
+              <li>Полиция показана как среда с правилами, конфликтами и человеческими решениями.</li>
+              <li>Личная линия семьи “вшита” в сюжетные повороты, усиливая напряжение.</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="episodes">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Мини-обзор серий</h2>
+          <p class="section__desc">
+            Краткие описания эпизодов первого сезона без раскрытия ключевых поворотов сюжета.
+          </p>
+        </div>
+    
+        <div class="accordion">
+          <details class="acc">
+            <summary>Серия 1</summary>
+            <p>Знакомство с Игорем и его образом жизни. События серии запускают цепочку изменений, которые меняют его привычный мир.</p>
+          </details>
+    
+          <details class="acc">
+            <summary>Серия 2</summary>
+            <p>Игорь сталкивается с реальностью службы в полиции. Новые правила быстро разрушают иллюзии о лёгком пути.</p>
+          </details>
+    
+          <details class="acc">
+            <summary>Серия 3</summary>
+            <p>Попытки влиться в коллектив сопровождаются конфликтами и первыми серьёзными ошибками.</p>
+          </details>
+    
+          <details class="acc">
+            <summary>Серия 4</summary>
+            <p>Герой начинает понимать, что каждое действие имеет последствия и влияет на окружающих.</p>
+          </details>
+    
+          <details class="acc">
+            <summary>Серия 5</summary>
+            <p>Личная и рабочая линии начинают пересекаться, усложняя моральный выбор Игоря.</p>
+          </details>
+    
+          <details class="acc">
+            <summary>Серия 6</summary>
+            <p>Доверие приходится доказывать поступками. Давление усиливается, а ответственность становится личной.</p>
+          </details>
+    
+          <details class="acc">
+            <summary>Серия 7</summary>
+            <p>Игорь делает шаг, который меняет отношение коллег, но одновременно создаёт новые трудности.</p>
+          </details>
+    
+          <details class="acc">
+            <summary>Серия 8</summary>
+            <p>Прошлое напоминает о себе, заставляя героя переосмыслить ценности и приоритеты.</p>
+          </details>
+    
+          <details class="acc">
+            <summary>Серия 9</summary>
+            <p>Ситуации достигают пика напряжения, где любая ошибка может дорого обойтись.</p>
+          </details>
+    
+          <details class="acc">
+            <summary>Серия 10</summary>
+            <p>Финал сезона подводит итог пути героя и показывает, кем он становится после пережитого.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Characters -->
+    <section class="section" id="characters">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Герои</h2>
+          <p class="section__desc">Карточки персонажей. Можно расширить и добавить больше героев.</p>
+        </div>
+
+        <div class="cards">
+          <article class="person">
+            <div class="person__top">
+              <div class="avatar">ИС</div>
+              <div>
+                <h3 class="person__name">Игорь Соколовский</h3>
+                <p class="person__role">Стажёр в полиции, “мажор” в прошлом</p>
+              </div>
+            </div>
+            <p class="person__text">
+              Начинает как избалованный наследник, но постепенно учится дисциплине и ответственности.
+              Его сильная сторона — упорство и умение быстро адаптироваться, слабая — импульсивность.
+            </p>
+            <ul class="tags">
+              <li>взросление</li><li>конфликт</li><li>характер</li>
+            </ul>
+          </article>
+
+          <article class="person">
+          <div class="person__top">
+              <div class="avatar">ВП</div>
+              <div>
+                <h3 class="person__name">Вика</h3>
+                <p class="person__role">Сотрудница отдела</p>
+              </div>
+            </div>
+            <p class="person__text">
+              Профессиональная, прямолинейная и принципиальная. Для Игоря — “зеркало” реальности:
+              через её реакцию он понимает, что доверие надо заслужить.
+            </p>
+            <ul class="tags">
+              <li>принципы</li><li>профи</li><li>доверие</li>
+            </ul>
+          </article>
+
+          <article class="person">
+            <div class="person__top">
+              <div class="avatar">ДШ</div>
+              <div>
+                <h3 class="person__name">Даня</h3>
+                <p class="person__role">Коллега по отделу</p>
+              </div>
+            </div>
+            <p class="person__text">
+              Человек “из системы”, для которого работа — это порядок и процедура. Его отношения с Игорем
+              проходят путь от скепсиса к рабочему взаимоуважению (не сразу и не без трений).
+            </p>
+            <ul class="tags">
+              <li>дисциплина</li><li>команда</li><li>конфликт</li>
+            </ul>
+          </article>
+
+          <article class="person">
+            <div class="person__top">
+              <div class="avatar">ОС</div>
+              <div>
+                <h3 class="person__name">Отец Игоря</h3>
+                <p class="person__role">Влиятельный человек, источник давления</p>
+              </div>
+            </div>
+            <p class="person__text">
+              Его решения запускают историю: он жёстко “отрезает” Игоря от привычной жизни.
+              В сезоне он важен как фигура власти и контроля, вокруг которой много недосказанности.
+            </p>
+            <ul class="tags">
+              <li>власть</li><li>давление</li><li>тайны</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section section--alt" id="gallery">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Отрывки и скриншоты</h2>
+        </div>
+
+        <div class="gallery" id="galleryGrid">
+          <button class="shot" data-full="img/shot 1.jpg" data-alt="Скриншот 1">
+            <img src="img/shot 1.jpg" alt="Скриншот 1" loading="lazy">
+          </button>
+          <button class="shot" data-full="img/shot 2.png" data-alt="Скриншот 2">
+            <img src="img/shot 2.png" alt="Скриншот 2" loading="lazy">
+          </button>
+          <button class="shot" data-full="img/shot 3.jpg" data-alt="Скриншот 3">
+            <img src="img/shot 3.jpg" alt="Скриншот 3" loading="lazy">
+          </button>
+          <button class="shot" data-full="img/shot 4.png" data-alt="Скриншот 4">
+            <img src="img/shot 4.png" alt="Скриншот 4" loading="lazy">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Timeline -->
+    <section class="section" id="timeline">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Таймлайн ключевых событий</h2>
+          <p class="section__desc">Упрощённый “скелет” сезона без раскрытия деталей финала.</p>
+        </div>
+
+        <ol class="timeline">
+        <li class="timeline__item">
+            <div class="timeline__dot" aria-hidden="true"></div>
+            <div class="timeline__content">
+              <h3>Падение с пьедестала</h3>
+              <p>Скандальная ситуация обрывает привычную жизнь и запускает принудительные изменения.</p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <div class="timeline__dot" aria-hidden="true"></div>
+            <div class="timeline__content">
+              <h3>Полиция как реальность</h3>
+              <p>Игорь попадает в отдел и сталкивается с недоверием, правилами и первыми делами.</p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <div class="timeline__dot" aria-hidden="true"></div>
+            <div class="timeline__content">
+              <h3>Личные мотивы усиливаются</h3>
+              <p>Семейная линия начинает влиять на выборы героя и меняет его отношение к происходящему.</p>
+            </div>
+          </li>
+          <li class="timeline__item">
+            <div class="timeline__dot" aria-hidden="true"></div>
+            <div class="timeline__content">
+              <h3>Выбор и последствия</h3>
+              <p>К финалу Игорь переходит от эмоций к решениям, которые имеют цену.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--alt" id="faq">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">FAQ</h2>
+          <p class="section__desc">Небольшие раскрывающиеся блоки.</p>
+        </div>
+
+        <div class="accordion" data-accordion>
+          <details class="acc">
+            <summary>Это официальный сайт?</summary>
+            <p>Нет. Это учебный/фан-сайт (портфолио) с обзорной информацией и вашим оформлением.</p>
+          </details>
+          <details class="acc">
+            <summary>Можно ли добавить видео-отрывки?</summary>
+            <p>Да: вставкой YouTube/VK (если есть легальный источник) или локальным видеофайлом.</p>
+          </details>
+          <details class="acc">
+            <summary>Как быстро поменять героев?</summary>
+            <p>Либо редактируете HTML карточек, либо я переведу “Героев” на массив в JS.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__left">
+          <div class="brand brand--small">
+            <span class="brand__mark">M</span>
+            <span class="brand__text">Мажор · Сезон 1</span>
+          </div>
+          <p class="footer__note">Фан/учебный одностраничник.</p>
+        </div>
+
+        <div class="footer__right">
+          <a class="btn btn--small btn--ghost" href="#top">Наверх</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Modal -->
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Просмотр изображения">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__panel" role="document">
+      <button class="modal__close" type="button" aria-label="Закрыть" data-close>×</button>
+      <img class="modal__img" id="modalImg" alt="" />
+      <div class="modal__caption" id="modalCaption"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
